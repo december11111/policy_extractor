@@ -1,0 +1,5 @@
+var ariaConfig = {
+  url: "https://service.govwza.cn",
+  fileUrl: "https://service.govwza.cn",
+  cssServerUrl: "https://service.govwza.cn",
+};

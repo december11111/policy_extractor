@@ -1,0 +1,102 @@
+[
+  {
+    "title": "关于进一步优化综合保税区进出区管理的公告",
+    "date": "2023年12月29日",
+    "direction": "扶持",
+    "industries": "保税区,物流,外贸",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 108
+  },
+  {
+    "id": 54,
+    "title": "国家发展改革委 国家能源局关于印发《新一代煤电升级专项行动实施方案（2025—2027年）》的通知",
+    "date": "2025年03月26日",
+    "direction": "扶持",
+    "industries": "电气设备",
+    "intensity": "强",
+    "timeline": "中期"
+  },
+  {
+    "title": "中华人民共和国海关对海南自由贸易港加工增值免关税货物税收征管暂行办法",
+    "date": "2025年7月23日",
+    "direction": "扶持",
+    "industries": "海南自贸港,制造业,外贸",
+    "intensity": "强",
+    "timeline": "长期",
+    "id": 97
+  },
+  {
+    "id": 2,
+    "title": "关于加快提升新能源汽车动力锂电池运输服务和安全保障能力的若干措施",
+    "date": "2024年09月14日",
+    "direction": "扶持",
+    "industries": "汽车,交通运输",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "id": 80,
+    "title": "国家能源局关于做好新能源消纳工作 保障新能源高质量发展的通知",
+    "date": "2024年05月28日",
+    "direction": "扶持",
+    "industries": "电气设备",
+    "intensity": "强",
+    "timeline": "长期"
+  },
+  {
+    "title": "国务院关于深入实施“人工智能+”行动的意见",
+    "date": "2025年08月21日",
+    "direction": "扶持",
+    "industries": "计算机",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 30
+  },
+  {
+    "id": 37,
+    "title": "关于调整享受车船税优惠的节能 新能源汽车产品技术要求的公告",
+    "date": "2024年05月27日",
+    "direction": "扶持",
+    "industries": "汽车",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "title": "关于印发乡镇卫生院 社区卫生服务中心中医药服务管理基本规范的通知",
+    "date": "2026年03月11日",
+    "direction": "中性",
+    "industries": "医疗,中医药,基层医疗",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 89
+  },
+  {
+    "id": 42,
+    "title": "金融监管总局 财政部 农业农村部关于加强协作促进生猪保险高质量发展的通知",
+    "date": "2026年03月03日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "农业,保险",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "title": "国务院办公厅转发海关总署《关于促进综合保税区扩能提质的若干措施》的通知",
+    "date": "2026年04月14日",
+    "direction": "扶持",
+    "industries": "保税区,外贸,制造业,物流",
+    "intensity": "中",
+    "timeline": "中期",
+    "id": 93
+  },
+  {
+    "title": "国家税务总局 国家金融监督管理总局关于进一步深化和规范“银税互动”工作的通知",
+    "date": "2026年03月27日",
+    "direction": "扶持",
+    "industries": "金融,银行,小微企业,税务",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 94
+  }
+]

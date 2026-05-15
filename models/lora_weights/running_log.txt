@@ -1,0 +1,395 @@
+[INFO|configuration_utils.py:673] 2026-04-04 15:44:25,794 >> loading configuration file /root/autodl-tmp/Qwen2-VL-7B-Instruct/config.json
+
+[INFO|configuration_utils.py:742] 2026-04-04 15:44:25,796 >> Model config Qwen2VLConfig {
+  "_name_or_path": "/root/autodl-tmp/Qwen2-VL-7B-Instruct",
+  "architectures": [
+    "Qwen2VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 3584,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 18944,
+  "max_position_embeddings": 32768,
+  "max_window_layers": 28,
+  "model_type": "qwen2_vl",
+  "num_attention_heads": 28,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 4,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": false,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.45.2",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "in_chans": 3,
+    "model_type": "qwen2_vl",
+    "spatial_patch_size": 14
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 152064
+}
+
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:25,797 >> loading file vocab.json
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:25,797 >> loading file merges.txt
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:25,797 >> loading file tokenizer.json
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:25,797 >> loading file added_tokens.json
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:25,797 >> loading file special_tokens_map.json
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:25,797 >> loading file tokenizer_config.json
+
+[INFO|tokenization_utils_base.py:2470] 2026-04-04 15:44:26,121 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+
+[INFO|image_processing_base.py:373] 2026-04-04 15:44:26,122 >> loading configuration file /root/autodl-tmp/Qwen2-VL-7B-Instruct/preprocessor_config.json
+
+[INFO|image_processing_base.py:373] 2026-04-04 15:44:26,124 >> loading configuration file /root/autodl-tmp/Qwen2-VL-7B-Instruct/preprocessor_config.json
+
+[INFO|image_processing_base.py:429] 2026-04-04 15:44:26,124 >> Image processor Qwen2VLImageProcessor {
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessor",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "patch_size": 14,
+  "processor_class": "Qwen2VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "size": {
+    "max_pixels": 12845056,
+    "min_pixels": 3136
+  },
+  "temporal_patch_size": 2
+}
+
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:26,125 >> loading file vocab.json
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:26,125 >> loading file merges.txt
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:26,125 >> loading file tokenizer.json
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:26,125 >> loading file added_tokens.json
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:26,125 >> loading file special_tokens_map.json
+
+[INFO|tokenization_utils_base.py:2204] 2026-04-04 15:44:26,125 >> loading file tokenizer_config.json
+
+[INFO|tokenization_utils_base.py:2470] 2026-04-04 15:44:26,444 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+
+[INFO|processing_utils.py:744] 2026-04-04 15:44:26,990 >> Processor Qwen2VLProcessor:
+- image_processor: Qwen2VLImageProcessor {
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessor",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "patch_size": 14,
+  "processor_class": "Qwen2VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "size": {
+    "max_pixels": 12845056,
+    "min_pixels": 3136
+  },
+  "temporal_patch_size": 2
+}
+
+- tokenizer: Qwen2TokenizerFast(name_or_path='/root/autodl-tmp/Qwen2-VL-7B-Instruct', vocab_size=151643, model_max_length=32768, is_fast=True, padding_side='left', truncation_side='right', special_tokens={'eos_token': '<|im_end|>', 'pad_token': '<|endoftext|>', 'additional_special_tokens': ['<|im_start|>', '<|im_end|>', '<|object_ref_start|>', '<|object_ref_end|>', '<|box_start|>', '<|box_end|>', '<|quad_start|>', '<|quad_end|>', '<|vision_start|>', '<|vision_end|>', '<|vision_pad|>', '<|image_pad|>', '<|video_pad|>']}, clean_up_tokenization_spaces=False),  added_tokens_decoder={
+	151643: AddedToken("<|endoftext|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151644: AddedToken("<|im_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151645: AddedToken("<|im_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151646: AddedToken("<|object_ref_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151647: AddedToken("<|object_ref_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151648: AddedToken("<|box_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151649: AddedToken("<|box_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151650: AddedToken("<|quad_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151651: AddedToken("<|quad_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151652: AddedToken("<|vision_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151653: AddedToken("<|vision_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151654: AddedToken("<|vision_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151655: AddedToken("<|image_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151656: AddedToken("<|video_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+}
+
+{
+  "processor_class": "Qwen2VLProcessor"
+}
+
+
+[INFO|configuration_utils.py:673] 2026-04-04 15:44:31,771 >> loading configuration file /root/autodl-tmp/Qwen2-VL-7B-Instruct/config.json
+
+[INFO|configuration_utils.py:742] 2026-04-04 15:44:31,776 >> Model config Qwen2VLConfig {
+  "_name_or_path": "/root/autodl-tmp/Qwen2-VL-7B-Instruct",
+  "architectures": [
+    "Qwen2VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 3584,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 18944,
+  "max_position_embeddings": 32768,
+  "max_window_layers": 28,
+  "model_type": "qwen2_vl",
+  "num_attention_heads": 28,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 4,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": false,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.45.2",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "in_chans": 3,
+    "model_type": "qwen2_vl",
+    "spatial_patch_size": 14
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 152064
+}
+
+
+[INFO|modeling_utils.py:3729] 2026-04-04 15:44:31,810 >> loading weights file /root/autodl-tmp/Qwen2-VL-7B-Instruct/model.safetensors.index.json
+
+[INFO|modeling_utils.py:1622] 2026-04-04 15:44:31,811 >> Instantiating Qwen2VLForConditionalGeneration model under default dtype torch.bfloat16.
+
+[INFO|configuration_utils.py:1099] 2026-04-04 15:44:31,815 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "eos_token_id": 151645
+}
+
+
+[WARNING|logging.py:328] 2026-04-04 15:44:31,874 >> `Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+
+[INFO|modeling_utils.py:4574] 2026-04-04 15:44:36,649 >> All model checkpoint weights were used when initializing Qwen2VLForConditionalGeneration.
+
+
+[INFO|modeling_utils.py:4582] 2026-04-04 15:44:36,649 >> All the weights of Qwen2VLForConditionalGeneration were initialized from the model checkpoint at /root/autodl-tmp/Qwen2-VL-7B-Instruct.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use Qwen2VLForConditionalGeneration for predictions without further training.
+
+[INFO|configuration_utils.py:1052] 2026-04-04 15:44:36,654 >> loading configuration file /root/autodl-tmp/Qwen2-VL-7B-Instruct/generation_config.json
+
+[INFO|configuration_utils.py:1099] 2026-04-04 15:44:36,654 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": true,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "pad_token_id": 151643,
+  "temperature": 0.01,
+  "top_k": 1,
+  "top_p": 0.001
+}
+
+
+[INFO|trainer.py:667] 2026-04-04 15:44:37,122 >> Using auto half precision backend
+
+[INFO|trainer.py:2243] 2026-04-04 15:44:37,823 >> ***** Running training *****
+
+[INFO|trainer.py:2244] 2026-04-04 15:44:37,823 >>   Num examples = 24
+
+[INFO|trainer.py:2245] 2026-04-04 15:44:37,823 >>   Num Epochs = 20
+
+[INFO|trainer.py:2246] 2026-04-04 15:44:37,823 >>   Instantaneous batch size per device = 2
+
+[INFO|trainer.py:2249] 2026-04-04 15:44:37,823 >>   Total train batch size (w. parallel, distributed & accumulation) = 8
+
+[INFO|trainer.py:2250] 2026-04-04 15:44:37,823 >>   Gradient Accumulation steps = 4
+
+[INFO|trainer.py:2251] 2026-04-04 15:44:37,823 >>   Total optimization steps = 60
+
+[INFO|trainer.py:2252] 2026-04-04 15:44:37,828 >>   Number of trainable parameters = 20,185,088
+
+[INFO|trainer.py:3705] 2026-04-04 15:46:59,945 >> Saving model checkpoint to saves/Qwen2-VL-7B-Instruct/lora/train_2026-04-04-15-40-54/checkpoint-60
+
+[INFO|configuration_utils.py:673] 2026-04-04 15:46:59,968 >> loading configuration file /root/autodl-tmp/Qwen2-VL-7B-Instruct/config.json
+
+[INFO|configuration_utils.py:742] 2026-04-04 15:46:59,969 >> Model config Qwen2VLConfig {
+  "architectures": [
+    "Qwen2VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 3584,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 18944,
+  "max_position_embeddings": 32768,
+  "max_window_layers": 28,
+  "model_type": "qwen2_vl",
+  "num_attention_heads": 28,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 4,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": false,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.45.2",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "in_chans": 3,
+    "model_type": "qwen2_vl",
+    "spatial_patch_size": 14
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 152064
+}
+
+
+[INFO|tokenization_utils_base.py:2641] 2026-04-04 15:47:00,093 >> tokenizer config file saved in saves/Qwen2-VL-7B-Instruct/lora/train_2026-04-04-15-40-54/checkpoint-60/tokenizer_config.json
+
+[INFO|tokenization_utils_base.py:2650] 2026-04-04 15:47:00,093 >> Special tokens file saved in saves/Qwen2-VL-7B-Instruct/lora/train_2026-04-04-15-40-54/checkpoint-60/special_tokens_map.json
+
+[INFO|image_processing_base.py:258] 2026-04-04 15:47:00,410 >> Image processor saved in saves/Qwen2-VL-7B-Instruct/lora/train_2026-04-04-15-40-54/checkpoint-60/preprocessor_config.json
+
+[INFO|trainer.py:2505] 2026-04-04 15:47:00,411 >> 
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+
+[INFO|image_processing_base.py:258] 2026-04-04 15:47:00,413 >> Image processor saved in saves/Qwen2-VL-7B-Instruct/lora/train_2026-04-04-15-40-54/preprocessor_config.json
+
+[INFO|trainer.py:3705] 2026-04-04 15:47:00,413 >> Saving model checkpoint to saves/Qwen2-VL-7B-Instruct/lora/train_2026-04-04-15-40-54
+
+[INFO|configuration_utils.py:673] 2026-04-04 15:47:00,432 >> loading configuration file /root/autodl-tmp/Qwen2-VL-7B-Instruct/config.json
+
+[INFO|configuration_utils.py:742] 2026-04-04 15:47:00,433 >> Model config Qwen2VLConfig {
+  "architectures": [
+    "Qwen2VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 3584,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 18944,
+  "max_position_embeddings": 32768,
+  "max_window_layers": 28,
+  "model_type": "qwen2_vl",
+  "num_attention_heads": 28,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 4,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": false,
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.45.2",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "in_chans": 3,
+    "model_type": "qwen2_vl",
+    "spatial_patch_size": 14
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 152064
+}
+
+
+[INFO|tokenization_utils_base.py:2641] 2026-04-04 15:47:00,547 >> tokenizer config file saved in saves/Qwen2-VL-7B-Instruct/lora/train_2026-04-04-15-40-54/tokenizer_config.json
+
+[INFO|tokenization_utils_base.py:2650] 2026-04-04 15:47:00,548 >> Special tokens file saved in saves/Qwen2-VL-7B-Instruct/lora/train_2026-04-04-15-40-54/special_tokens_map.json
+
+[INFO|modelcard.py:449] 2026-04-04 15:47:00,787 >> Dropping the following result as it does not have all the necessary fields:
+{'task': {'name': 'Causal Language Modeling', 'type': 'text-generation'}}
+

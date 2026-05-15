@@ -1,0 +1,803 @@
+[
+  {
+    "title": "关于提升境外人员入境数字化服务便利性的实施意见",
+    "date": "2026年02月05日",
+    "direction": "扶持",
+    "industries": "计算机,商业贸易",
+    "intensity": "强",
+    "timeline": "中长期",
+    "id": 83
+  },
+  {
+    "title": "工业和信息化部办公厅关于开展2025年人工智能产业及赋能新型工业化创新任务揭榜挂帅工作的通知",
+    "date": "2025年11月05日",
+    "direction": "扶持",
+    "industries": "计算机,工业",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 65
+  },
+  {
+    "id": 44,
+    "title": "中国人民银行关于银行业金融机构人民币跨境同业融资业务有关事宜的通知",
+    "date": "2026年2月26日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "金融,跨境业务",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "id": 29,
+    "title": "中国人民银行 国家外汇局关于境内企业境外上市资金管理有关问题的通知",
+    "date": "2026年4月1日",
+    "source": "国务院",
+    "direction": "中性",
+    "industries": "金融,资本市场",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "title": "国务院关于《中国（江苏）自由贸易试验区生物医药全产业链开放创新发展方案》的批复",
+    "date": "2025年08月18日",
+    "direction": "扶持",
+    "industries": "医药,医疗,服务业",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 85
+  },
+  {
+    "title": "四部门关于开展2025年度享受增值税加计抵减政策的集成电路企业清单制定工作的通知",
+    "date": "2025年09月16日",
+    "direction": "扶持",
+    "industries": "集成电路,电子,半导体",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 100
+  },
+  {
+    "id": 67,
+    "title": "国务院办公厅关于做好金融'五篇大文章'的指导意见",
+    "date": "2025年03月02日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "金融",
+    "intensity": "强",
+    "timeline": "中长期"
+  },
+  {
+    "title": "关于“十五五”期间支持科技创新进口税收优惠政策的通知",
+    "date": "2026年1月1日",
+    "direction": "扶持",
+    "industries": "科研,教育,科技创新",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 96
+  },
+  {
+    "title": "关于“十五五”期间进口科学研究、科技开发和教学用品免税清单的通知",
+    "date": "2026年1月1日",
+    "direction": "扶持",
+    "industries": "科研,教育,科技",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 95
+  },
+  {
+    "title": "三部门关于印发轻工业数字化转型实施方案的通知",
+    "date": "2025年03月08日",
+    "direction": "扶持",
+    "industries": "轻工制造,计算机",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 19
+  },
+  {
+    "id": 38,
+    "title": "关于'十五五'期间支持科技创新进口税收优惠政策的通知",
+    "date": "2026年1月1日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "科技,教育",
+    "intensity": "强",
+    "timeline": "中期"
+  },
+  {
+    "title": "中共中央办公厅 国务院办公厅关于数字贸易改革创新发展的意见",
+    "date": "2024年8月17日",
+    "direction": "扶持",
+    "industries": "商业贸易,计算机",
+    "intensity": "强",
+    "timeline": "中长期",
+    "id": 11
+  },
+  {
+    "id": 8,
+    "title": "关于实施中小微企业贷款贴息政策的通知",
+    "date": "2026年01月19日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "金融,中小微企业",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "title": "关于优化综合保税区仓储货物按状态分类监管的公告",
+    "date": "2023年12月20日",
+    "direction": "扶持",
+    "industries": "保税区,仓储物流,外贸",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 107
+  },
+  {
+    "id": 62,
+    "title": "住房城乡建设部办公厅关于启用建筑业企业资质等建设工程企业资质电子证书的通知",
+    "date": "2026年01月15日",
+    "source": "国务院",
+    "direction": "中性",
+    "industries": "建筑业",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "title": "国家药监局关于发布医疗器械网络销售质量管理规范的公告",
+    "date": "2025年10月1日",
+    "direction": "中性",
+    "industries": "医疗器械,电商,互联网",
+    "intensity": "强",
+    "timeline": "短期",
+    "id": 90
+  },
+  {
+    "title": "四部门关于印发国家人工智能产业综合标准化体系建设指南（2024版）的通知",
+    "date": "2024年06月05日",
+    "direction": "中性",
+    "industries": "计算机",
+    "intensity": "强",
+    "timeline": "长期",
+    "id": 63
+  },
+  {
+    "title": "关于加强数据要素学科专业建设和数字人才队伍建设的意见",
+    "date": "2025年11月10日",
+    "direction": "扶持",
+    "industries": "教育,计算机",
+    "intensity": "强",
+    "timeline": "长期",
+    "id": 20
+  },
+  {
+    "id": 4,
+    "title": "关于印发《文化产业发展专项资金管理办法》的通知",
+    "date": "2025年12月09日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "文化",
+    "intensity": "强",
+    "timeline": "长期"
+  },
+  {
+    "id": 14,
+    "title": "道路机动车辆生产企业及产品公告",
+    "date": "2024年07月09日",
+    "direction": "中性",
+    "industries": "汽车",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "id": 72,
+    "title": "新能源汽车废旧动力电池回收和综合利用管理暂行办法",
+    "date": "2025年10月30日",
+    "direction": "中性",
+    "industries": "汽车,环保工程",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "id": 45,
+    "title": "商务部关于发布第二批国家加工贸易产业园名单的通知",
+    "date": "2026年03月21日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "外贸,制造业",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "id": 68,
+    "title": "商务部等8部门办公厅关于印发《2026年汽车以旧换新补贴实施细则》的通知",
+    "date": "2025年12月30日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "汽车",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "title": "国家知识产权局办公室关于开展“人工智能+”知识产权信息公共服务应用场景建设的通知",
+    "date": "2025年06月20日",
+    "direction": "扶持",
+    "industries": "计算机",
+    "intensity": "中",
+    "timeline": "中期",
+    "id": 59
+  },
+  {
+    "title": "商务部等8部门关于大力发展数字消费共创数字时代美好生活的指导意见",
+    "date": "2025年09月24日",
+    "direction": "扶持",
+    "industries": "商业贸易,计算机",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 57
+  },
+  {
+    "id": 25,
+    "title": "关于跨境电子商务出口退运商品税收优惠政策的公告",
+    "date": "2026年02月06日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "跨境电商",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "title": "国务院办公厅关于全面深化药品医疗器械监管改革促进医药产业高质量发展的意见",
+    "date": "2024年12月30日",
+    "direction": "扶持",
+    "industries": "医药,医疗器械",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 86
+  },
+  {
+    "title": "关于做好2025年中小企业数字化转型城市试点工作的通知",
+    "date": "2025年05月07日",
+    "direction": "扶持",
+    "industries": "计算机",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 13
+  },
+  {
+    "id": 64,
+    "title": "关于2026—2027年度乘用车企业平均燃料消耗量与新能源汽车积分管理有关事项的通知",
+    "date": "2025年11月07日",
+    "direction": "中性",
+    "industries": "汽车",
+    "intensity": "强",
+    "timeline": "中期"
+  },
+  {
+    "title": "国家药监局关于进一步调整和优化进口医疗器械产品在中国境内企业生产有关事项的公告",
+    "date": "2025年03月17日",
+    "direction": "扶持",
+    "industries": "医疗器械,制造业",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 91
+  },
+  {
+    "id": 50,
+    "title": "《鼓励外商投资产业目录（2025年版）》",
+    "date": "2026年2月1日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "外商投资",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "id": 77,
+    "title": "金融监管总局 工业和信息化部 交通运输部 商务部关于深化改革加强监管促进新能源车险高质量发展的指导意见",
+    "date": "2025年01月13日",
+    "direction": "扶持",
+    "industries": "非银金融,汽车",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "title": "四部门关于发布《中小企业数字化赋能专项行动方案（2025—2027年）》的通知",
+    "date": "2024年12月12日",
+    "direction": "扶持",
+    "industries": "计算机",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 81
+  },
+  {
+    "title": "教育部办公厅关于组织实施数字化赋能教师发展行动的通知",
+    "date": "2025年07月02日",
+    "direction": "扶持",
+    "industries": "教育,计算机",
+    "intensity": "中",
+    "timeline": "中期",
+    "id": 58
+  },
+  {
+    "id": 23,
+    "title": "国务院关于全面建立困难残疾人生活补贴和重度残疾人护理补贴制度的意见",
+    "date": "2015年09月22日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "社会福利",
+    "intensity": "强",
+    "timeline": "长期"
+  },
+  {
+    "id": 5,
+    "title": "国管局 中直管理局关于做好中央和国家机关新能源汽车推广使用工作的通知",
+    "date": "2024年09月27日",
+    "direction": "扶持",
+    "industries": "汽车",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "id": 39,
+    "title": "国务院办公厅关于释放体育消费潜力进一步推进体育产业高质量发展的意见",
+    "date": "2025年08月30日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "体育",
+    "intensity": "强",
+    "timeline": "中期"
+  },
+  {
+    "id": 47,
+    "title": "商务部等9单位关于支持新能源汽车贸易合作健康发展的意见",
+    "date": "2023年12月07日",
+    "direction": "扶持",
+    "industries": "汽车,商业贸易",
+    "intensity": "强",
+    "timeline": "中期"
+  },
+  {
+    "id": 27,
+    "title": "交通运输部 财政部关于印发《新能源城市公交车及动力电池更新补贴实施细则》的通知",
+    "date": "2024年07月29日",
+    "direction": "扶持",
+    "industries": "汽车,交通运输",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "id": 48,
+    "title": "国家发展改革委 国家能源局关于优化集中式新能源发电企业市场报价的通知（试行）",
+    "date": "2025年11月18日",
+    "direction": "扶持",
+    "industries": "电气设备",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "id": 24,
+    "title": "关于《国家税务总局关于发布〈出口业务增值税和消费税退（免）税管理办法〉的公告》的解读",
+    "date": "2026年1月5日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "外贸",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "id": 34,
+    "title": "国家税务总局等9部门关于开展2026年助力小微经营主体发展'春雨润苗'专项行动的通知",
+    "date": "2026年03月20日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "金融,科技,教育,农业",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "id": 26,
+    "title": "交通运输大规模设备更新行动方案",
+    "date": "2024年5月31日",
+    "direction": "扶持",
+    "industries": "交通运输,汽车",
+    "intensity": "强",
+    "timeline": "中期"
+  },
+  {
+    "id": 12,
+    "title": "国家发展改革委关于印发《国家新兴产业创新中心管理办法》的通知",
+    "date": "2025年12月29日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "新兴产业,科技",
+    "intensity": "强",
+    "timeline": "中长期"
+  },
+  {
+    "title": "国家税务总局 财政部 中国证监会关于进一步完善个人转让上市公司限售股所得个人所得税有关征管服务事项的公告",
+    "date": "2024年12月27日",
+    "direction": "中性",
+    "industries": "资本市场,证券,税务",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 106
+  },
+  {
+    "id": 28,
+    "title": "国家能源局关于支持电力领域新型经营主体创新发展的指导意见",
+    "date": "2024年11月28日",
+    "direction": "扶持",
+    "industries": "电气设备",
+    "intensity": "强",
+    "timeline": "中期"
+  },
+  {
+    "id": 61,
+    "title": "国家发展改革委 国家能源局关于深化新能源上网电价市场化改革 促进新能源高质量发展的通知",
+    "date": "2025年01月27日",
+    "direction": "扶持",
+    "industries": "电气设备",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "id": 73,
+    "title": "两会精神看落实 | 如何推动长期护理保险制度落地见效",
+    "date": "2026-03-27",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "医疗,养老",
+    "intensity": "强",
+    "timeline": "中期"
+  },
+  {
+    "title": "国家税务总局关于推广应用全面数字化电子发票的公告",
+    "date": "2021年12月1日",
+    "direction": "中性",
+    "industries": "财税,计算机",
+    "intensity": "强",
+    "timeline": "短期",
+    "id": 17
+  },
+  {
+    "title": "两部门关于开展智能养老服务机器人结对攻关与场景应用试点工作的通知",
+    "date": "2025年05月26日",
+    "direction": "扶持",
+    "industries": "计算机,医疗服务",
+    "intensity": "中",
+    "timeline": "中期",
+    "id": 82
+  },
+  {
+    "id": 1,
+    "title": "社保'第六险'来了 读懂这些关键'热词'",
+    "date": "2026-03-27",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "医疗,养老",
+    "intensity": "中",
+    "timeline": "中期"
+  },
+  {
+    "id": 7,
+    "title": "商务部办公厅关于组织开展2025年千县万镇新能源汽车消费季活动的通知",
+    "date": "2025年06月23日",
+    "direction": "扶持",
+    "industries": "汽车",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "id": 6,
+    "title": "国务院关于同意河北雄安高新技术产业开发区升级为国家高新技术产业开发区的批复",
+    "date": "2026年02月11日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "高新技术产业",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "title": "教育部 国家语委 中央网信办关于加强数字中文建设 推进语言文字信息化发展的意见",
+    "date": "2025年01月08日",
+    "direction": "扶持",
+    "industries": "教育,计算机",
+    "intensity": "强",
+    "timeline": "长期",
+    "id": 43
+  },
+  {
+    "id": 76,
+    "title": "国家发展改革委 财政部关于优化完善无线电频率占用费标准的通知",
+    "date": "2026年03月24日",
+    "source": "国务院",
+    "direction": "限制",
+    "industries": "通信,航天,工业",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "title": "商务部办公厅关于实施数字消费提升行动的通知",
+    "date": "2024年04月09日",
+    "direction": "扶持",
+    "industries": "商业贸易,计算机",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 22
+  },
+  {
+    "id": 15,
+    "title": "人力资源社会保障部 财政部 税务总局 金融监管总局 中国证监会关于领取个人养老金有关问题的通知",
+    "date": "2025年9月1日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "金融,养老",
+    "intensity": "中",
+    "timeline": "长期"
+  },
+  {
+    "id": 60,
+    "title": "互联网平台企业涉税信息报送规定",
+    "date": "2025年06月20日",
+    "source": "国务院",
+    "direction": "限制",
+    "industries": "平台经济,互联网",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "id": 9,
+    "title": "国家税务总局令（第60号）税务人员税收业务违法行为处分规定",
+    "date": "2025年11月11日",
+    "source": "国务院",
+    "direction": "限制",
+    "industries": "税务,行政",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "title": "国家发展改革委等部门关于加快招标投标领域人工智能推广应用的实施意见",
+    "date": "2026年02月06日",
+    "direction": "扶持",
+    "industries": "计算机",
+    "intensity": "强",
+    "timeline": "短期",
+    "id": 46
+  },
+  {
+    "title": "财政部 国家卫生健康委 海关总署 税务总局 国家药监局关于海南自由贸易港药品、医疗器械“零关税”政策的通知",
+    "date": "2024年09月05日",
+    "direction": "扶持",
+    "industries": "医药,医疗器械,商业贸易,海南自贸港",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 92
+  },
+  {
+    "id": 53,
+    "title": "商务部关于发布第二批国家加工贸易产业园名单的通知",
+    "date": "2026年03月21日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "外贸,制造业",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "title": "国家税务总局关于优化企业所得税预缴纳税申报有关事项的公告",
+    "date": "2025年07月07日",
+    "direction": "中性",
+    "industries": "税务,财税",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 103
+  },
+  {
+    "id": 33,
+    "title": "关于2026—2027年减免车辆购置税新能源汽车产品技术要求的公告",
+    "date": "2025年09月22日",
+    "direction": "扶持",
+    "industries": "汽车",
+    "intensity": "强",
+    "timeline": "中期"
+  },
+  {
+    "title": "国家药监局综合司关于印发药品监管人工智能典型应用场景清单的通知",
+    "date": "2024年06月13日",
+    "direction": "扶持",
+    "industries": "医药,计算机",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 21
+  },
+  {
+    "title": "三部门关于2025年度享受增值税加计抵减政策的先进制造业企业名单制定工作有关事项的通知",
+    "date": "2025年05月28日",
+    "direction": "扶持",
+    "industries": "先进制造业,工业",
+    "intensity": "中",
+    "timeline": "短期",
+    "id": 104
+  },
+  {
+    "title": "教育部等五部门关于印发《“人工智能+教育”行动计划》的通知",
+    "date": "2026年04月02日",
+    "direction": "扶持",
+    "industries": "教育,计算机",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 52
+  },
+  {
+    "title": "关于2026—2027年减免车辆购置税新能源汽车产品技术要求的公告",
+    "date": "2025年09月22日",
+    "direction": "扶持",
+    "industries": "汽车,新能源汽车",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 99
+  },
+  {
+    "title": "国家发展改革委 国家数据局 财政部 自然资源部关于深化智慧城市发展 推进城市全域数字化转型的指导意见",
+    "date": "2024年05月14日",
+    "direction": "扶持",
+    "industries": "计算机,公用事业",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 18
+  },
+  {
+    "id": 35,
+    "title": "国家能源局关于推进煤炭与新能源融合发展的指导意见",
+    "date": "2025年10月28日",
+    "direction": "扶持",
+    "industries": "采掘,电气设备",
+    "intensity": "强",
+    "timeline": "中期"
+  },
+  {
+    "id": 70,
+    "title": "道路机动车辆生产企业及产品公告",
+    "date": "2024年10月18日",
+    "direction": "中性",
+    "industries": "汽车",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "title": "国家药监局关于“人工智能+药品监管”的实施意见",
+    "date": "2026年03月11日",
+    "direction": "扶持",
+    "industries": "医药,计算机",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 3
+  },
+  {
+    "id": 10,
+    "title": "五部门关于开展2024年新能源汽车下乡活动的通知",
+    "date": "2024年05月15日",
+    "direction": "扶持",
+    "industries": "汽车",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "title": "人力资源社会保障部 财政部 国家税务总局 金融监管总局 中国证监会关于领取个人养老金有关问题的通知",
+    "date": "2025年07月13日",
+    "direction": "扶持",
+    "industries": "养老,金融,保险,公募基金",
+    "intensity": "中",
+    "timeline": "长期",
+    "id": 101
+  },
+  {
+    "id": 32,
+    "title": "交通运输部办公厅 国家发展改革委办公厅 财政部办公厅关于进一步做好新能源城市公交车及动力电池更新工作的补充通知",
+    "date": "2024年09月24日",
+    "direction": "扶持",
+    "industries": "汽车,交通运输",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "id": 49,
+    "title": "关于印发育儿补贴制度管理规范（试行）的通知",
+    "date": "2025年08月24日",
+    "source": "国务院",
+    "direction": "扶持",
+    "industries": "社会福利,生育",
+    "intensity": "中",
+    "timeline": "长期"
+  },
+  {
+    "id": 56,
+    "title": "五部门关于开展2025年新能源汽车下乡活动的通知",
+    "date": "2025年05月30日",
+    "direction": "扶持",
+    "industries": "汽车",
+    "intensity": "中",
+    "timeline": "短期"
+  },
+  {
+    "title": "教育部等九部门关于加快推进教育数字化的意见",
+    "date": "2025年04月11日",
+    "direction": "扶持",
+    "industries": "教育,计算机",
+    "intensity": "强",
+    "timeline": "长期",
+    "id": 36
+  },
+  {
+    "id": 51,
+    "title": "国家发展改革委 国家能源局关于完善价格机制促进新能源发电就近消纳的通知",
+    "date": "2025年09月09日",
+    "direction": "扶持",
+    "industries": "电气设备",
+    "intensity": "强",
+    "timeline": "中长期"
+  },
+  {
+    "title": "关于海南自由贸易港货物进出“一线”、“二线”及在岛内流通税收政策的通知",
+    "date": "2025年07月18日",
+    "direction": "扶持",
+    "industries": "海南自贸港,外贸,物流",
+    "intensity": "强",
+    "timeline": "长期",
+    "id": 102
+  },
+  {
+    "id": 40,
+    "title": "国务院关于修改《社会团体登记管理条例》的决定",
+    "date": "2026年2月24日",
+    "source": "国务院",
+    "direction": "中性",
+    "industries": "社会组织",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "id": 78,
+    "title": "全国农业普查条例",
+    "date": "2026年3月13日",
+    "source": "国务院",
+    "direction": "中性",
+    "industries": "农业",
+    "intensity": "强",
+    "timeline": "短期"
+  },
+  {
+    "title": "关于延续实施养老、托育、家政等社区家庭服务业税费优惠政策的公告",
+    "date": "2026年01月15日",
+    "direction": "扶持",
+    "industries": "养老,托育,家政,社区服务",
+    "intensity": "中",
+    "timeline": "中期",
+    "id": 98
+  },
+  {
+    "title": "国务院办公厅关于印发《深化医药卫生体制改革2024年重点工作任务》的通知",
+    "date": "2024年06月03日",
+    "direction": "中性",
+    "industries": "医疗,医保,医药",
+    "intensity": "强",
+    "timeline": "短期",
+    "id": 87
+  },
+  {
+    "title": "国家发展改革委 国家能源局关于推进“人工智能+”能源高质量发展的实施意见",
+    "date": "2025年09月04日",
+    "direction": "扶持",
+    "industries": "电气设备,计算机",
+    "intensity": "强",
+    "timeline": "中期",
+    "id": 71
+  },
+  {
+    "id": 79,
+    "title": "国家能源局关于加强电力安全治理 以高水平安全保障新型电力系统高质量发展的意见",
+    "date": "2024年11月20日",
+    "direction": "中性",
+    "industries": "电气设备",
+    "intensity": "强",
+    "timeline": "长期"
+  }
+]

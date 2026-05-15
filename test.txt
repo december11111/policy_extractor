@@ -1,0 +1,2 @@
+cd autodl-tmp
+python original_api_server.py
